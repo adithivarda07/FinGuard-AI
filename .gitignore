@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.env
+*.pkl
+*.joblib
+*.db
+*.sqlite3
+.DS_Store
+Thumbs.db
